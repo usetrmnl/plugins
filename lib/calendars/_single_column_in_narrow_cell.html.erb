@@ -1,0 +1,11 @@
+<%# Place right after a .columns container. In a 3x3 mashup, a cell one grid column wide is too narrow
+    for two columns of days side by side, so stack the days in a single column there instead.
+    Runs before the framework's overflow engine, which starts on window load. %>
+<script>
+  (function (script) {
+    var columns = script.previousElementSibling;
+    if (columns && columns.closest('.mashup--3x3 .mashup-cell--col-span-1')) {
+      columns.setAttribute('data-overflow-max-cols', '1');
+    }
+  })(document.currentScript);
+</script>
