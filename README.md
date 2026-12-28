@@ -120,5 +120,6 @@ native plugin structure:
 - [Patent Drawings](https://github.com/nbbou81000/trmnl-patents) by [@nbbou81000](https://github.com/nbbou81000)
 - [Ciné Poster](https://github.com/nbbou81000/trmnl-cine-poster) by [@nbbou81000](https://github.com/nbbou81000)
 - [Rolling Month Calendar](https://github.com/BartSchuurmans/trmnl-rolling-month-calendar) by [@BartSchuurmans](https://github.com/BartSchuurmans)
+- [Grades.com Reviews](https://github.com/smart-sites/grades-trmnl) by [@smart-sites](https://github.com/smart-sites)
 
 to be featured here, add `trmnl` topic to your repo, then open a PR or join the developer-only Discord server (link inside TRMNL UI).
